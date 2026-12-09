@@ -1,0 +1,8 @@
+﻿step_order,metric,value
+1,Raw price observations,288006
+2,Raw retailer names merged: names,391
+3,Raw retailer names merged: chains,44
+4,Observations mapped to a chain,226037
+5,Duplicate rows flagged,7395
+6,Price outliers flagged,28
+7,Clean observations used in analysis,280583

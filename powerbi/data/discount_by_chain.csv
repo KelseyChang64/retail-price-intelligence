@@ -1,0 +1,16 @@
+﻿country_code,chain,observations,discounted,discount_rate_pct,with_valid_depth,avg_depth_pct,depth_reliable
+FR,Biocoop,2383,209,8.8,195,6.1,yes
+FR,Lidl,1319,94,7.1,70,19.8,no
+FR,Franprix,5075,350,6.9,69,29.9,no
+FR,Monoprix,5901,208,3.5,120,25.5,yes
+FR,Carrefour,30842,902,2.9,785,23.7,yes
+FR,Auchan,23803,671,2.8,629,13.7,yes
+FR,E.Leclerc,54531,1386,2.5,1062,28.6,yes
+FR,Naturalia,1702,37,2.2,16,15.3,no
+FR,Système U,15238,301,2.0,53,30.7,no
+FR,Intermarché,18896,157,0.8,26,28.5,no
+FR,Casino Group,1603,12,0.7,6,30.0,no
+FR,G20,1089,6,0.6,5,32.8,no
+US,Safeway,14654,7437,50.8,7433,24.0,yes
+US,Whole Foods Market,4530,1513,33.4,1395,22.8,yes
+US,Costco,1364,191,14.0,191,26.2,yes

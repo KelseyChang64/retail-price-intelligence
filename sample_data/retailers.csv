@@ -1,0 +1,495 @@
+﻿retailer_id,retailer_name,retailer_brand,retailer_type,location_type,city,country,country_code
+R_003b541011fc7c61,Centre Commercial E.Leclerc,Centre Commercial E.Leclerc,supermarket,OSM,Le Rusquet,France,FR
+R_010f23c36157c341,Carrefour City,Carrefour City,supermarket,OSM,Saint-Ismier,France,FR
+R_01d2ff5c38fe5b0f,Casabio,Biocoop,supermarket,OSM,Grenoble,France,FR
+R_027268726e274d88,Bahadourian,Bahadourian,supermarket,OSM,Lyon,France,FR
+R_028ec8db76713fdc,München,,administrative,OSM,München,Deutschland,DE
+R_032edaf86ac44b7c,Spar Kronstadparken,Spar,supermarket,OSM,Bergen,Norge,NO
+R_033a485c6c411f9f,Circle K Viken,Circle K,fuel,OSM,Bergen,Norge,NO
+R_0349682a329ba66f,Smart & Final extra!,Smart & Final,supermarket,OSM,Mountain View,United States,US
+R_037a78c1ce562c9b,Carrefour express,,retail,OSM,Lyon,France,FR
+R_04a22f290ed5b735,Grocery Outlet,Grocery Outlet,supermarket,OSM,Palo Alto,United States,US
+R_050e40ea0730cce9,Walmart Supercenter,Walmart,supermarket,OSM,Mountain View,United States,US
+R_052bcc9a6c52e782,E. Leclerc,E. Leclerc,supermarket,OSM,Orvault,France,FR
+R_055e9d42618f4ea3,Carrefour,Carrefour,supermarket,OSM,Échirolles,France,FR
+R_086aebdfd06afa39,Paris Store Strasbourg,Paris Store,convenience,OSM,Strasbourg,France,FR
+R_09b32bc0e9de930a,LIDL,Lidl,supermarket,OSM,Firenze,Italia,IT
+R_09c627fbc6f5d132,Tvornica zdrave hrane,,deli,OSM,Grad Zagreb,Hrvatska,HR
+R_0a85a87473232d91,Côté Nature,Côté Nature,supermarket,OSM,Strasbourg,France,FR
+R_0b749d7aff9ca2c5,Interspar,Spar,supermarket,OSM,Grad Rijeka,Hrvatska,HR
+R_0be33dd39e833ae3,Intermarché Super,Intermarché Super,supermarket,OSM,Bourg-de-Thizy,France,FR
+R_0c62a3f2082565a7,Kaufland,Kaufland,supermarket,OSM,Poznań,Polska,PL
+R_0cd6535dcb52e451,Intermarché,Intermarché,supermarket,OSM,Mons-en-Barœul,France,FR
+R_0d48c5cfba13f807,Rimi,Rimi,supermarket,OSM,Tartu linn,Eesti,EE
+R_0de79e128f329660,Centre Commercial E.Leclerc,Centre Commercial E.Leclerc,supermarket,OSM,Gennevilliers,France,FR
+R_0e415e5e19761638,Super U,Station U,fuel,OSM,Saint-Médard-de-Mussidan,France,FR
+R_0e4e3ceecf51097d,Carrefour City,Carrefour City,convenience,OSM,Puteaux,France,FR
+R_0efaae49c9b0f1eb,Carrefour City,Carrefour City,convenience,OSM,Nancy,France,FR
+R_0fdfe98eee812688,E-Center,EDEKA,supermarket,OSM,Hannover,Deutschland,DE
+R_0ff7896539035c65,Costco,Costco,wholesale,OSM,Mountain View,United States,US
+R_1151bd097196b33d,REWE Center,Rewe,supermarket,OSM,Frankfurt am Main,Deutschland,DE
+R_11e9582ca4e22456,Lidl,Lidl,supermarket,OSM,Nanterre,France,FR
+R_12646ca4309d844a,Rewe,Rewe,supermarket,OSM,Stuttgart,Deutschland,DE
+R_134dd8e242115040,U Express,U Express,convenience,OSM,Vandœuvre-lès-Nancy,France,FR
+R_1388c9047d402046,Bio C' Bon,Bio C' Bon,supermarket,OSM,Vincennes,France,FR
+R_13bff054b5a76735,Real Canadian Superstore,Real Canadian Superstore,supermarket,OSM,Coquitlam,Canada,CA
+R_1551be0628ff437a,Lerøy mat,Meny,supermarket,OSM,Bergen,Norge,NO
+R_169f1c9911a9f927,E.Leclerc,E.Leclerc,supermarket,OSM,Paris,France,FR
+R_171ac7fd4daaeec9,Migros,Migros,supermarket,OSM,Nyon,Schweiz/Suisse/Svizzera/Svizra,CH
+R_173b1759c7a2fbb8,Carrefour Market,Carrefour Market,supermarket,OSM,Bruxelles - Brussel,België / Belgique / Belgien,BE
+R_17cb8baad3ffcc27,REWE,Rewe,supermarket,OSM,Pinneberg,Deutschland,DE
+R_1802245552ea2989,Bunnpris Kronstad,Bunnpris,supermarket,OSM,Bergen,Norge,NO
+R_18972b41264dd80d,Delhaize,Delhaize,supermarket,OSM,Jette,België / Belgique / Belgien,BE
+R_18f181353d6754c7,Coop Prix Farmen,Coop Prix,supermarket,OSM,Brønnøysund,Norge,NO
+R_1980979ddbf05b23,Carrefour Market,Carrefour Market,supermarket,OSM,Valserhône,France,FR
+R_1a27a76540714a20,Auchan,Auchan,supermarket,OSM,Laxou,France,FR
+R_1a4791e430ae2fa1,tegut,tegut,supermarket,OSM,Bamberg,Deutschland,DE
+R_1b0157b07ba9a675,Monoprix,Monoprix,supermarket,OSM,Paris,France,FR
+R_1b5f20e969353276,Carrefour,Carrefour,supermarket,OSM,Gennevilliers,France,FR
+R_1b786d251f9cb586,Super U,Super U,supermarket,OSM,Dun-sur-Auron,France,FR
+R_1b9789facebfb279,Carrefour Contact,Carrefour Contact,supermarket,OSM,Marcq-en-Barœul,France,FR
+R_1bfdc2cd6a07fe87,ATU Duty Free,,convenience,OSM,Skulte,Latvija,LV
+R_1c5b398fe49900c9,La Vie Claire,La Vie Claire,supermarket,OSM,Paris,France,FR
+R_1c71ce212f61df80,Auchan,Auchan,supermarket,OSM,Belley,France,FR
+R_1d1aaaaaddff37da,Franprix,Franprix,convenience,OSM,Grenoble,France,FR
+R_1d4aa2abfe21de47,Carrefour City,Carrefour City,supermarket,OSM,Paris,France,FR
+R_1d4c35eef1ddfad3,Jour de Fête,Jour de Fête,party,OSM,Échirolles,France,FR
+R_1e2af599e9d6a61c,Extra Danmarksplass,Extra,supermarket,OSM,Bergen,Norge,NO
+R_1ed21677d04ba52f,Satoriz Saint-Martin-d'Hères,Satoriz,supermarket,OSM,Saint-Martin-d'Hères,France,FR
+R_1eddfd1935a8c370,DionyCoop La Ferme,,supermarket,OSM,Saint-Denis,France,FR
+R_1ef78bab8a415967,Netto Marken-Discount,Netto Marken-Discount,supermarket,OSM,Dahme/Mark,Deutschland,DE
+R_1f146fb6e99fef94,Franprix,Franprix,convenience,OSM,Levallois-Perret,France,FR
+R_1f581493f4f50440,D1,,supermarket,OSM,Tunja,Colombia,CO
+R_222aac9e02064bbc,Les Comptoirs De La Bio,Les Comptoirs De La Bio,supermarket,OSM,Givet,France,FR
+R_233a7fe48bbd3bfe,Trio promo,,supermarket,OSM,Nancy,France,FR
+R_237f29a5096baa26,Super U,Super U,supermarket,OSM,Maromme,France,FR
+R_243948ee4690d73f,Auchan,Auchan,supermarket,OSM,Grenoble,France,FR
+R_24970f44a5d260e8,Carrefour Market,Carrefour Market,supermarket,OSM,Reims,France,FR
+R_2506c16a2cf8eb04,La Melting Coop,,convenience,OSM,Villeurbanne,France,FR
+R_270578985da5c243,Sale,Sale,convenience,OSM,Tornio,Suomi / Finland,FI
+R_271870e162974751,Relay,Relay,newsagent,OSM,Paris,France,FR
+R_273841a792a7225a,E.Leclerc,E.Leclerc,supermarket,OSM,Caen,France,FR
+R_27850d720bcd2d2b,Tang Frères Vitry,,supermarket,OSM,Vitry-sur-Seine,France,FR
+R_279deae0c90c0630,Match,Match,supermarket,OSM,Saint-Max,France,FR
+R_281eda0bd063d339,Auchan,Auchan,supermarket,OSM,Noyelles-Godault,France,FR
+R_28b6f66cd992f11b,Carrefour Contact,Carrefour Contact,convenience,OSM,Saint-Sauveur-de-Montagut,France,FR
+R_28f5e2cc651c051e,E. Leclerc,E. Leclerc,supermarket,OSM,Perpignan,France,FR
+R_2901ae0f944f0227,Kaufland,Kaufland,supermarket,OSM,Ludwigsburg,Deutschland,DE
+R_2a6e309c5d09a822,Super U,Super U,supermarket,OSM,Huningue,France,FR
+R_2a736bba72c1f2a7,Intermarché,Intermarché,supermarket,OSM,Clichy,France,FR
+R_2b98b31676410fe8,Intermarché Contact,Intermarché Contact,convenience,OSM,Lamure-sur-Azergues,France,FR
+R_2c2096236ff0a74e,MPREIS,MPREIS,supermarket,OSM,St. Pauls - San Paolo,Italia,IT
+R_2d12b497543a3da9,Carrefour Market,Carrefour Market,supermarket,OSM,Bosc-le-Hard,France,FR
+R_2d5515f785a64e4a,Moire 2,Plus Market,convenience,OSM,Grad Rijeka,Hrvatska,HR
+R_2e69dc48b98dadef,Super U,Super U,supermarket,OSM,Sisteron,France,FR
+R_2e707f97a6bc6bd2,Hannibals,,gift,OSM,Wien,Österreich,AT
+R_2ecc0c86397f8742,Mercadona,Mercadona,supermarket,OSM,Ovar,Portugal,PT
+R_2f7a8573175b19e1,Intermarché Express,Intermarché,supermarket,OSM,Clichy,France,FR
+R_2fb559ad2dfc8b49,dm,dm,chemist,OSM,Freiburg im Breisgau,Deutschland,DE
+R_2fe7c66c43dea794,Morrisons,Morrisons,supermarket,OSM,Hartlepool,United Kingdom,GB
+R_3198637eaba8e2c5,Utile,Utile,convenience,OSM,Grenoble,France,FR
+R_32043a2791b4fda5,Brittany Ferries,,ticket,OSM,Ouistreham,France,FR
+R_3242157f4afa75b4,Kaufland,Kaufland,supermarket,OSM,Berlin,Deutschland,DE
+R_335e14bede9b4e27,E. Leclerc,E. Leclerc,supermarket,OSM,Saint-Martin-d'Hères,France,FR
+R_33d27d6ecb6531d7,Match,Match,supermarket,OSM,Vandœuvre-lès-Nancy,France,FR
+R_33dfe59a053c524a,U Express,U Express,convenience,OSM,Lyon,France,FR
+R_34137ee9327d43ae,Lidl,Lidl,supermarket,OSM,Nancy,France,FR
+R_353a5014ac0b9382,Spar,Spar,supermarket,OSM,Grenoble,France,FR
+R_363b362e2b0d6a9c,EDEKA,EDEKA,supermarket,OSM,Fellbach,Deutschland,DE
+R_364b361d3686a36c,Lidl,Lidl,supermarket,OSM,Bamberg,Deutschland,DE
+R_36e3969da1246d55,Monop',Monop',convenience,OSM,Paris,France,FR
+R_383df51385bcd80c,Rema 1000 Viken,Rema 1000,supermarket,OSM,Bergen,Norge,NO
+R_384cf60a1dd82ac9,Migros,Migros,supermarket,OSM,Thalwil,Schweiz/Suisse/Svizzera/Svizra,CH
+R_393e0c5d91daf955,HIT,HIT,supermarket,OSM,Stuttgart,Deutschland,DE
+R_39d4090d3c9637c6,Cardenas,Cardenas,supermarket,OSM,East Palo Alto,United States,US
+R_3a8cebc2dc188d2f,Auchan Supermarché City Lyon Université,Auchan Supermarché,supermarket,OSM,Lyon,France,FR
+R_3aa9ce5c98a71f77,Lidl,Lidl,supermarket,OSM,Cardiff,United Kingdom,GB
+R_3ad9f57b051563bc,Co-op Food,Co-op Food,convenience,OSM,Slough,United Kingdom,GB
+R_3b2d1a3db1ecdddd,Auchan,Auchan,fuel,OSM,Poitiers,France,FR
+R_3b375236ba4c3f4b,Carrefour Market,Carrefour Market,convenience,OSM,Vitry-sur-Seine,France,FR
+R_3be78625410379b4,Fresh Thyme,Fresh Thyme,supermarket,OSM,Rochester Hills,United States,US
+R_3c6e82db2232cf06,Lidl,Lidl,supermarket,OSM,Grad Zagreb,Hrvatska,HR
+R_3ca5a195e2cf1b99,Rewe,Rewe,supermarket,OSM,Bielefeld,Deutschland,DE
+R_3cb9625598775f3b,Kaufland,Kaufland,supermarket,OSM,Strausberg,Deutschland,DE
+R_3dbaeec074e0e4d0,Costco,Costco,wholesale,OSM,San Jose,United States,US
+R_3dfa7965b39433f6,НК-Сити,,supermarket,OSM,Хабаровск,Россия,RU
+R_3e4c4081c00cefb2,L'Eau Vive,L'Eau Vive,supermarket,OSM,Grenoble,France,FR
+R_3e7531d974504400,Botanic,Botanic,garden_centre,OSM,Montbonnot-Saint-Martin,France,FR
+R_3ea9b0df8eb4e9b6,Picard,Picard,frozen_food,OSM,Villejuif,France,FR
+R_3ee0d1beb044af20,Kaufland,Kaufland,supermarket,OSM,Hohen Neuendorf,Deutschland,DE
+R_3fa8bf1ebcad2ca8,Aldi,Aldi,supermarket,OSM,Birkenhead,United Kingdom,GB
+R_4069b41efbfcfb2d,Graoucoop,,supermarket,OSM,Metz,France,FR
+R_40a04012f44228e7,Pam,Pam,supermarket,OSM,Torino,Italia,IT
+R_40c19ebba9d2686b,Mercadona,Mercadona,supermarket,OSM,Mazarrón,España,ES
+R_40da381f0a4ad934,Aldi,ALDI Nord,supermarket,OSM,Bielefeld,Deutschland,DE
+R_40e8446410eeb74b,G20,G20,supermarket,OSM,Montreuil,France,FR
+R_424afb5010aae10a,Morrisons,Morrisons,supermarket,OSM,London,United Kingdom,GB
+R_425a3b00a12046d7,Action,Action,variety_store,OSM,Échirolles,France,FR
+R_431919bcb9f3a698,Centre commercial E. Leclerc,Centre commercial E. Leclerc,supermarket,OSM,Bourg-lès-Valence,France,FR
+R_4326a902967e3b36,Naturalia,Naturalia,supermarket,OSM,Nancy,France,FR
+R_43ac6a6a8c4c9e49,E. Leclerc,E. Leclerc,supermarket,OSM,Nanterre,France,FR
+R_43c1c30dc75afaa8,Carrefour,Carrefour,supermarket,OSM,Łódź,Polska,PL
+R_442dd7a169c8a2e0,Casino,Casino,supermarket,OSM,Saint-Ismier,France,FR
+R_4458e521a47ece87,E.Leclerc,E.Leclerc,supermarket,OSM,Anglet,France,FR
+R_449f8cab8ca25d3a,Carrefour,Carrefour,supermarket,OSM,Lille,France,FR
+R_44cbaa6c81b9a4c5,Carrefour Market,Carrefour Market,supermarket,OSM,Lille,France,FR
+R_452c92407607b0c8,Small,,supermarket,OSM,Павлодар Қ.Ә.,Қазақстан,KZ
+R_4547998eb3d61aba,La p'tite distrib,,convenience,OSM,Lyon,France,FR
+R_4574b1e8a80661f3,La Vie Claire,La Vie Claire,convenience,OSM,Grenoble,France,FR
+R_45dacc099664abb9,Willys Landskrona Infarten,Willys,supermarket,OSM,Landskrona kommun,Sverige,SE
+R_45efe59406503bb7,Decò,Decò,supermarket,OSM,Mazara del Vallo,Italia,IT
+R_4660f9f5691a8ae3,Intermarché Super,Intermarché Super,supermarket,OSM,Amplepuis,France,FR
+R_46c64aec996ac39f,EuroSpin,EuroSpin,supermarket,OSM,Kozina,Slovenija,SI
+R_47836255eb9156db,Decathlon,Decathlon,sports,OSM,Grenoble,France,FR
+R_4904ed017e153c80,Lidl,Lidl,supermarket,OSM,Reading,United Kingdom,GB
+R_4936653a83c30ff3,Foothill Produce,,greengrocer,OSM,Los Altos,United States,US
+R_493845cbefd6515b,Picard,Picard,frozen_food,OSM,Clichy,France,FR
+R_49aa63432f1ad30a,Carrefour Market,Carrefour Market,convenience,OSM,Lyon,France,FR
+R_4a2fd639eacba8c5,Tang Frères,,supermarket,OSM,Paris,France,FR
+R_4a87e5422b694332,Centre Commercial E. Leclerc,Centre Commercial E. Leclerc,supermarket,OSM,Saint-Magne-de-Castillon,France,FR
+R_4b1a584f6c02c138,Netto,Netto,supermarket,OSM,Strausberg,Deutschland,DE
+R_4b5b2f821eda1bcf,Super U,Super U,supermarket,OSM,Grenoble,France,FR
+R_4b672cad33bba877,Carrefour Market,Carrefour Market,supermarket,OSM,Careil,France,FR
+R_4b84f974e717b536,Carrefour City,Carrefour City,convenience,OSM,Paris,France,FR
+R_4bdb6cb0494f64fb,Super U,Super U,supermarket,OSM,Lamastre,France,FR
+R_4c843893a47899ff,Viet-Hung,,convenience,OSM,Grenoble,France,FR
+R_4d1040108c66a26e,Whole Foods Market,Whole Foods Market,supermarket,OSM,Santa Clara,United States,US
+R_4d3b2de3755ea468,Franprix,Franprix,convenience,OSM,Clichy,France,FR
+R_4d765419058eb770,L'Occitane,L'Occitane,cosmetics,OSM,Oslo,Norge,NO
+R_4dc1ac2ec3d3acb3,Trader Joe's,Trader Joe's,supermarket,OSM,Mountain View,United States,US
+R_4de74149522d28fb,E. Leclerc,E. Leclerc,supermarket,OSM,Échirolles,France,FR
+R_4fc2a76b73ef30a4,Bon app !,,convenience,OSM,Nancy,France,FR
+R_50880624462a3c38,Nob Hill Foods,,supermarket,OSM,Mountain View,United States,US
+R_50b7f460aef19f93,Carrefour City,Carrefour City,supermarket,OSM,Saint-Ouen-sur-Seine,France,FR
+R_51841382c281c9f3,Carrefour Grenoble Meylan,Carrefour,supermarket,OSM,Meylan,France,FR
+R_51c412ef340d0314,Paris Store,,supermarket,OSM,Roubaix,France,FR
+R_522205eb8312dd8d,Lidl,Lidl,supermarket,OSM,Columbia,United States,US
+R_5223215cc0721f2d,Lidl,Lidl,supermarket,OSM,Frankfurt am Main,Deutschland,DE
+R_524a8a3dabdbb99f,Tesco Express,Tesco Express,convenience,OSM,London,United Kingdom,GB
+R_54801024ad8e2aab,Sainsbury's,Sainsbury's,supermarket,OSM,London,United Kingdom,GB
+R_54851fc271ec0925,E.Leclerc Express,,supermarket,OSM,Vandœuvre-lès-Nancy,France,FR
+R_54af4f3dd7af21fb,orgainic.com,orgainic.com,online,ONLINE,,,
+R_54b11db4bf5a3dc1,E.Leclerc,E.Leclerc,supermarket,OSM,Rouen,France,FR
+R_56946533512b5721,Windmill Market,,supermarket,OSM,San Juan Bautista,United States,US
+R_569e0387b9e333a2,Carrefour,Carrefour,mall,OSM,Vénissieux,France,FR
+R_56cfbe4ea416a0f1,Carrefour City,Carrefour City,supermarket,OSM,Levallois-Perret,France,FR
+R_5814da4c1e7e002a,Sakura Market,,convenience,OSM,San Jose,United States,US
+R_58c7405199031f7c,Super U,Super U,supermarket,OSM,Maubec,France,FR
+R_5900221cc7a4fcfc,Biocoop,Biocoop,supermarket,OSM,Grenoble,France,FR
+R_59ddfd81368e58a8,Intermarché,Intermarché,supermarket,OSM,Lyon,France,FR
+R_5ad63361e9f1ed31,tegut,tegut,supermarket,OSM,Fulda,Deutschland,DE
+R_5b3d44a8dda6714f,Whole Foods Market,Whole Foods Market,supermarket,OSM,Katy,United States,US
+R_5d55a74ffb837fb3,E.Leclerc Express,E.Leclerc Express,supermarket,OSM,Nancy,France,FR
+R_5daddbe10be4aef1,Extra Kalfarveien,Extra,supermarket,OSM,Bergen,Norge,NO
+R_5f63c849c381f378,Bio C' Bon,Bio C' Bon,supermarket,OSM,Lyon,France,FR
+R_5f6ddbf7d9547aa2,Rossmann,Rossmann,chemist,OSM,Wuppertal,Deutschland,DE
+R_5f77c5557e253e7a,Coop,Coop,supermarket,OSM,Landskrona,Sverige,SE
+R_5f9ac8ba4aaf8e66,Lidl Hartlepool,Lidl,supermarket,OSM,Hartlepool,United Kingdom,GB
+R_601ce55067be6509,Auchan,Auchan,supermarket,OSM,Dardilly,France,FR
+R_6025100d3dc8f877,Extra Bergen storsenter,Extra,supermarket,OSM,Bergen,Norge,NO
+R_60381fefa20aaa34,Intermarché,Intermarché,supermarket,OSM,Jarville-la-Malgrange,France,FR
+R_6077ee96ceada607,London Drugs,London Drugs,pharmacy,OSM,New Westminster,Canada,CA
+R_607ee95a975d9845,Aldi,ALDI Nord,supermarket,OSM,Strausberg,Deutschland,DE
+R_6273238a90723a1a,Super U,Super U,supermarket,OSM,Les Houches,France,FR
+R_637bd061178dc036,Bunnpris Damsgård,Bunnpris,supermarket,OSM,Bergen,Norge,NO
+R_63a3d310269d39f4,Fred Meyer,Fred Meyer,supermarket,OSM,Lynnwood,United States,US
+R_63a4c51480d9a645,Monoprix,Monoprix,supermarket,OSM,Arcueil,France,FR
+R_63bc4111aeecb674,Extra Leuthenhaven,Extra,supermarket,OSM,Trondheim,Norge,NO
+R_6402c49cc55bcc0b,Monoprix,Monoprix,supermarket,OSM,Nice,France,FR
+R_64db0d05f7d7fb1c,U Express,U Express,supermarket,OSM,Campen,France,FR
+R_64e5f9cd6379b289,全聯福利中心,全聯福利中心,supermarket,OSM,東區商圈,臺灣,TW
+R_651d5ba2b10267bb,www.dm.de,www.dm.de,online,ONLINE,,,
+R_65b5e8f89a60d551,U Express,U Express,supermarket,OSM,Nantes,France,FR
+R_6619a3045b8e92d3,L'Eau Vive,L'Eau Vive,supermarket,OSM,Brié-et-Angonnes,France,FR
+R_661ff3393088a665,Super U,Super U,supermarket,OSM,Lyon,France,FR
+R_6735c75bb5e23834,Rema 1000 Danmarksplass,Rema 1000,supermarket,OSM,Bergen,Norge,NO
+R_67b7b63e888bad66,Пир,,convenience,OSM,Хабаровск,Россия,RU
+R_6817d7814028f338,Carrefour Market,Carrefour Market,supermarket,OSM,Veynes,France,FR
+R_6976c2d657b02999,...nah und gut,EDEKA,convenience,OSM,Berlin,Deutschland,DE
+R_6979d4aff7831b46,G20,G20,supermarket,OSM,Lille,France,FR
+R_699b7fb9cb9bda52,E. Leclerc,E. Leclerc,supermarket,OSM,Nancy,France,FR
+R_6a628d3be828665b,Intermarché super Clémenceau,Intermarché,supermarket,OSM,Montpellier,France,FR
+R_6a795703293d7bec,King Long Store,,convenience,OSM,Grenoble,France,FR
+R_6c5b84a5dfee507a,Mollie Stone's,,supermarket,OSM,Palo Alto,United States,US
+R_6c95afc256508bf4,Whole Foods Market,Whole Foods Market,supermarket,OSM,Palo Alto,United States,US
+R_6cc396f2f97d759e,Intermarché Super,Intermarché Super,supermarket,OSM,Bezons,France,FR
+R_6d87c58a622aea9b,E.Leclerc Levallois,E.Leclerc,supermarket,OSM,Levallois-Perret,France,FR
+R_6d99482275aeec36,Country Sun,,supermarket,OSM,Palo Alto,United States,US
+R_6ddd20c38cf7cb01,Match,Match,supermarket,OSM,Marcq-en-Barœul,France,FR
+R_6e01ef72e897c0f0,aelia Duty Free,,department_store,OSM,Colombier-Saugnieu,France,FR
+R_6e1e5403157f5cdf,E. Leclerc Drive,E. Leclerc Drive,supermarket,OSM,Échirolles,France,FR
+R_6e758acd5258b400,Coop Värnhem,Coop,supermarket,OSM,Malmö,Sverige,SE
+R_6e7d92422bbc3515,Marché U,,supermarket,OSM,Monaco,Monaco,MC
+R_6f55d6efe6283506,Draeger's,,supermarket,OSM,Los Altos,United States,US
+R_7046822c5ceb66a7,Centre Commercial E.Leclerc,Centre Commercial E.Leclerc,supermarket,OSM,Montélimar,France,FR
+R_70c72406e10cfba4,Carrefour City,Carrefour City,supermarket,OSM,Clichy,France,FR
+R_71279f63af3532b1,Intermarché Hyper,Intermarché Hyper,supermarket,OSM,Lunel,France,FR
+R_716748db3601afe8,Biotiga,,convenience,OSM,Bordeaux,France,FR
+R_7230c98c7bd673da,Stora Coop,Coop (Sweden),supermarket,OSM,Lund,Sverige,SE
+R_727a0f2c47be8d85,FoodMaxx,FoodMaxx,supermarket,OSM,Santa Clara,United States,US
+R_73de76f70ec55971,Monoprix,Monoprix,supermarket,OSM,Nancy,France,FR
+R_752be9bde10785d2,Carrefour Market,Carrefour Market,supermarket,OSM,Bezons,France,FR
+R_756e614636a419c7,Spar,Spar,convenience,OSM,Gordes,France,FR
+R_758aae051708b261,E-Center,Edeka,supermarket,OSM,Stuttgart,Deutschland,DE
+R_77b85c56471e1330,Kiwi Nesttun sentrum,Kiwi,supermarket,OSM,Bergen,Norge,NO
+R_77cd05bb32772244,U Express,U Express,supermarket,OSM,Échirolles,France,FR
+R_780644828a74adec,City Vest,,mall,OSM,Aarhus,Danmark,DK
+R_7846795665ef720d,Spar Hrvatska,,commercial,OSM,Grad Zagreb,Hrvatska,HR
+R_7868df01b7b3123a,Monoprix,Monoprix,supermarket,OSM,Lyon,France,FR
+R_789c6ee7b5507c49,Carrefour,Carrefour,supermarket,OSM,Montélimar,France,FR
+R_797fd1471bea1275,Naturalia,Naturalia,supermarket,OSM,Paris,France,FR
+R_7a45cf70dc5b770a,G20,G20,supermarket,OSM,Paris,France,FR
+R_7adba14b2c45ad22,E. Leclerc,E. Leclerc,supermarket,OSM,Vandœuvre-lès-Nancy,France,FR
+R_7b927bedba202941,Relay,Relay,newsagent,OSM,Nancy,France,FR
+R_7b96916689b37474,OXXO,,convenience,OSM,Opichén,México,MX
+R_7cdc2e5a0c282d48,Intermarché Express,Intermarché Super,supermarket,OSM,Lyon,France,FR
+R_7d5d0f438eae5003,Blessig,,supermarket,OSM,Saint-Flour,France,FR
+R_7d654bea7897d172,Intermarché Super Port,Intermarché Super,supermarket,OSM,Port,France,FR
+R_7df8763a4cca6588,Tottus,Tottus,supermarket,OSM,Antofagasta,Chile,CL
+R_7e74a15ba70e7200,Intermarché,Intermarché,supermarket,OSM,Grenoble,France,FR
+R_7f1102a9295a8581,Super U,Super U,supermarket,OSM,Paris,France,FR
+R_7fd37738e5c15d29,Sitis Market,Sitis,convenience,OSM,Paris,France,FR
+R_7fd606e333b1e035,Coop,Coop,supermarket,OSM,Leytron,Schweiz/Suisse/Svizzera/Svizra,CH
+R_80225476ee8c9f6d,Carrefour,Carrefour,supermarket,OSM,Monéteau,France,FR
+R_803c4a975d11674c,Intermarché,Intermarché,supermarket,OSM,Vizille,France,FR
+R_8084deb9ecbc8e0a,Monoprix,Monoprix,supermarket,OSM,Marcq-en-Barœul,France,FR
+R_80925a1708c34faf,Centre Commercial E.Leclerc,Centre Commercial E.Leclerc,supermarket,OSM,Clichy,France,FR
+R_80c77803c69db36e,Carrefour Market,Carrefour Market,supermarket,OSM,Andelat,France,FR
+R_80ce63a91baaaf54,Maroc ⵍⵎⵖⵔⵉⴱ المغرب,,administrative,OSM,,Maroc ⵍⵎⵖⵔⵉⴱ المغرب,MA
+R_81467f78b9c2a7e2,Casino Shop,Casino Shop,convenience,OSM,Grenoble,France,FR
+R_816bfd5edd0b30f7,Auchan,Auchan,supermarket,OSM,Saint-Jean-de-Braye,France,FR
+R_829b49ee87e3118b,DMart,,department_store,OSM,,India,IN
+R_83c3fd1eedf98eef,Aldi,ALDI Nord,supermarket,OSM,Jessen (Elster),Deutschland,DE
+R_849637985a450cff,Lucky,Lucky,supermarket,OSM,Sunnyvale,United States,US
+R_84ac491f5c34016a,Safeway,Safeway,supermarket,OSM,Mountain View,United States,US
+R_850da795fc7fbc47,Netto Marken-Discount,Netto Marken-Discount,supermarket,OSM,Chemnitz,Deutschland,DE
+R_85384d9f836ebd30,Intermarché,,department_store,OSM,Varces-Allières-et-Risset,France,FR
+R_8615def90059930b,Intermarché,Intermarché,supermarket,OSM,Saint-Flour,France,FR
+R_866e891b36db34ca,Auchan,Auchan,supermarket,OSM,Auxerre,France,FR
+R_868a321877626d75,Carrefour Market,Carrefour Market,supermarket,OSM,Amplepuis,France,FR
+R_86a9690feb28ac54,E.Leclerc Drive,E.Leclerc Drive,outpost,OSM,Nancy,France,FR
+R_86b5c0a47d73e1bf,Walgreens,Walgreens,chemist,OSM,Millbrae,United States,US
+R_870fb943cb15fab2,U Express,U Express,supermarket,OSM,Grenoble,France,FR
+R_8774abd01a210d68,Lidl,Lidl,supermarket,OSM,Berlin,Deutschland,DE
+R_87c8592c09679e15,全聯福利中心,全聯福利中心,supermarket,OSM,華山,臺灣,TW
+R_8810d66ba496c8ed,REWE City,REWE,supermarket,OSM,Mainz,Deutschland,DE
+R_89d58d71d67d2753,Carrefour Contact,Carrefour Contact,supermarket,OSM,Franois,France,FR
+R_89f3b6bbb587ce69,Basu Stationary,,general,OSM,Khanakul,India,IN
+R_8a5a82f307bbd0c3,Rema 1000 Gyldenpris,Rema 1000,supermarket,OSM,Bergen,Norge,NO
+R_8a8192d76fac421b,Target,Target,department_store,OSM,Sunnyvale,United States,US
+R_8b27c4e5ec7f2245,Giant,,supermarket,OSM,Singapore,Singapore,SG
+R_8b3ce33ca16bc53b,Chicken Republic,Chicken Republic,fast_food,OSM,Ikeja,Nigeria,NG
+R_8c05eff3bc05ec18,ShopRite,ShopRite,supermarket,OSM,Huntington Station,United States,US
+R_8c8608c79a82e4ff,Carrefour,Carrefour,supermarket,OSM,Arcueil,France,FR
+R_8d6babcdf1457b3d,Lidl,Lidl,supermarket,OSM,Gap,France,FR
+R_8dd27f98657fdc07,Carrefour Market,Carrefour Market,convenience,OSM,Paris,France,FR
+R_8debd1a71fd9e4d6,Migros,Migros,supermarket,OSM,Les Pommerats,Schweiz/Suisse/Svizzera/Svizra,CH
+R_8e95901fd0946677,Biedronka,Biedronka,supermarket,OSM,Łódź,Polska,PL
+R_90202eec2f07c0d2,Intermarché,Intermarché,supermarket,OSM,Aurillac,France,FR
+R_9029e622164766af,La Grande Épicerie,,department_store,OSM,Paris,France,FR
+R_905b1e8525dd963e,Plodine,Plodine,supermarket,OSM,Grad Zagreb,Hrvatska,HR
+R_90e1085981c6797c,Biocoop - Un Écrin Vert,Biocoop,supermarket,OSM,Montreuil,France,FR
+R_90ea2073c4c6fe9c,Diagonal,,supermarket,OSM,Clichy,France,FR
+R_91ddd3f83b8f7d52,Hofer,Hofer,supermarket,OSM,Mödling,Österreich,AT
+R_932293d025c5ab83,Rimi Express,Rimi,convenience,OSM,Rīga,Latvija,LV
+R_93753dc022b14387,Spar Gourmet,Spar,supermarket,OSM,Mödling,Österreich,AT
+R_93d9a2a0d72d5591,Tokyo Central,,supermarket,OSM,Cupertino,United States,US
+R_94328af2573a7d5a,Action,Action,variety_store,OSM,Paris,France,FR
+R_95418950e997985c,家樂福,家樂福,supermarket,OSM,亞洲新灣區,臺灣,TW
+R_954ae7ed220ee3d0,La Vie Claire Lyon Rockefeller,La Vie Claire,convenience,OSM,Lyon,France,FR
+R_958fce3888f61f9b,REWE,REWE,supermarket,OSM,Kiel,Deutschland,DE
+R_959e3cb54093596d,Carrefour City,Carrefour City,convenience,OSM,Lyon,France,FR
+R_95c0dd806a60cc6a,Total - Relais Pont de l'Isère,Total,fuel,OSM,Pont-de-l'Isère,France,FR
+R_9686fa2fffff0d89,Kaufland,Kaufland,supermarket,OSM,Chemnitz,Deutschland,DE
+R_97232780dae54116,E. Leclerc,,mall,OSM,Civrieux-d'Azergues,France,FR
+R_979e11c3c2b4fee9,Bio C' Bon,Bio C' Bon,supermarket,OSM,Paris,France,FR
+R_982b3a56515349c3,7-Eleven,7-Eleven,convenience,OSM,Los Gatos,United States,US
+R_996febbb962e0703,Gigaboks Åsane,Gigaboks,wholesale,OSM,Bergen,Norge,NO
+R_99f878bfe9dd262d,www.shoprite.com,www.shoprite.com,online,ONLINE,,,
+R_9a1b9ad902905fa3,Żabka,,supermarket,OSM,Roszków,Polska,PL
+R_9be91f19e3bd4933,Rey,,supermarket,OSM,Panamá,Panamá,PA
+R_9c2447d2852303cc,Netto City,Netto City,supermarket,OSM,München,Deutschland,DE
+R_9c69c1a92905ea93,Mudir Dokan,,yes,OSM,ঢাকা,বাংলাদেশ,BD
+R_9c96de52312b72b5,Carrefour City,Carrefour City,supermarket,OSM,Annecy,France,FR
+R_9d44ed3fee04177c,Target,Target,department_store,OSM,Town of Smithtown,United States,US
+R_9d8cf8997101cc54,Intermarché,Intermarché,supermarket,OSM,Rieux,France,FR
+R_9ed0766d3b6f00a6,Lafayette,Lafayette,pharmacy,OSM,Grenoble,France,FR
+R_9fec8606008dd1f5,Holdbart,,variety_store,OSM,Bergen,Norge,NO
+R_a0049b83f1585cc1,ALDI,ALDI,supermarket,OSM,Levallois-Perret,France,FR
+R_a136011cf3ea4fa3,Tesco Express,Tesco Express,convenience,OSM,Cardiff,United Kingdom,GB
+R_a2150ee24eb511bf,Ava's Market and Deli,,greengrocer,OSM,Mountain View,United States,US
+R_a2a0b831f77ae365,NOZ,NOZ,variety_store,OSM,Rennes,France,FR
+R_a313e87f6ce0f891,Oliven eksotisk mat,,supermarket,OSM,Bergen,Norge,NO
+R_a3904881d5a8eee1,Spar,Spar,convenience,OSM,Saint-Nazaire,France,FR
+R_a3f1cc86fc6fb4c2,Super U,Super U,supermarket,OSM,Veynes,France,FR
+R_a41871f9ec6b5371,City,,supermarket,OSM,Marseille,France,FR
+R_a441af40b5e1b305,Biocoop Les Pousses de Menilmontant,Biocoop,supermarket,OSM,Paris,France,FR
+R_a4956d14a855a5ff,Carrefour City,Carrefour City,supermarket,OSM,Grenoble,France,FR
+R_a4d053c7fdc7e587,Colruyt,Colruyt,supermarket,OSM,Laneuveville-devant-Nancy,France,FR
+R_a4e8e411e931e987,Lidl,Lidl,supermarket,OSM,München,Deutschland,DE
+R_a52b5439cfb97e34,ALDI,ALDI Nord,supermarket,OSM,Bochum,Deutschland,DE
+R_a5559e85e2584e37,Intermarché,Intermarché,supermarket,OSM,Le Bourg-d'Oisans,France,FR
+R_a5abbdfceb13b961,Carrefour,Carrefour,supermarket,OSM,Aubervilliers,France,FR
+R_a67e5e98bf1e0405,www.rewe.de,www.rewe.de,online,ONLINE,,,
+R_a6dd608b791a31d6,Migros Serrières,,supermarket,OSM,Peseux,Schweiz/Suisse/Svizzera/Svizra,CH
+R_a708c3d09a699fa4,Monoprix,Monoprix,supermarket,OSM,Grenoble,France,FR
+R_a7339006ab5aa596,Intermarché,Intermarché,supermarket,OSM,Langres,France,FR
+R_a78402ff5c5c0c94,Nahkauf,Nahkauf,supermarket,OSM,Darmstadt,Deutschland,DE
+R_a7e81d52dcfc177e,E.Leclerc,E.Leclerc,supermarket,OSM,Canteleu,France,FR
+R_a81218989720992b,Carrefour,Carrefour,supermarket,OSM,Berchem-Sainte-Agathe - Sint-Agatha-Berchem,België / Belgique / Belgien,BE
+R_a8d7dcefbc9ef60e,La Rochelle - Villeneuve Intermarché,,recycling,OSM,La Rochelle,France,FR
+R_a9efac1a6d0fbd4b,Carrefour,Carrefour,supermarket,OSM,Schœlcher,France,FR
+R_a9fdbae771136657,Bayern,,administrative,OSM,,Deutschland,DE
+R_aabc56a8eb70cd06,Monoprix,Monoprix,supermarket,OSM,Montreuil,France,FR
+R_ab05600262ed4f4b,T&T Supermarket,,supermarket,OSM,San Jose,United States,US
+R_ab3587386450bf9e,Moa,,supermarket,OSM,Lyon,France,FR
+R_ab512d96f8626212,Franprix,Franprix,convenience,OSM,Lyon,France,FR
+R_ac2f64b7bc101049,Edeka,EDEKA,supermarket,OSM,München,Deutschland,DE
+R_acc52a62a5feed17,Interspar,Interspar,supermarket,OSM,Graz,Österreich,AT
+R_ad33a5dfed5dc81d,Grocery Outlet,Grocery Outlet,supermarket,OSM,Sunnyvale,United States of America,US
+R_ad48468c8a9f8b29,Carrefour Market,Carrefour Market,supermarket,OSM,Vannes,France,FR
+R_ad4c4f37eb8649cf,Spar,Spar,convenience,OSM,Grenoble,France,FR
+R_ae3ec42dcdd9917b,U Express,U Express,supermarket,OSM,Lyon,France,FR
+R_aeaa945dc0a03dfa,Castro Valley Natural Grocery,,greengrocer,OSM,Castro Valley,United States,US
+R_af962ef9dc9972c7,Lidl,Lidl,supermarket,OSM,Grimsby,United Kingdom,GB
+R_afe197f4ef9aaf22,Lidl,Lidl,supermarket,OSM,Santa Maria da Feira,Portugal,PT
+R_affc0d09d49b37fe,Huis Maria,Alvo,supermarket,OSM,Ruiselede,België / Belgique / Belgien,BE
+R_b053fac479952ecd,Naturalia,Naturalia,supermarket,OSM,Vincennes,France,FR
+R_b055e0dc5af381f9,Biocoop,Biocoop,supermarket,OSM,Lyon,France,FR
+R_b1bec2627345df59,Dollarstore,Dollarstore,variety_store,OSM,Landskrona kommun,Sverige,SE
+R_b31cb8fb14138cc5,Leaf Market,,supermarket,OSM,Lyon,France,FR
+R_b3231255107851ec,Whole Foods Market,Whole Foods Market,supermarket,OSM,Los Altos,United States,US
+R_b323719a43fab97f,Carrefour Market,Carrefour Market,supermarket,OSM,Crolles,France,FR
+R_b34719043f72ec71,REWE,Rewe,supermarket,OSM,Mainz,Deutschland,DE
+R_b3e1a30372a24b93,Vival,Vival,convenience,OSM,Corps,France,FR
+R_b4d9295d23b30872,Rema 1000 Marken,Rema 1000,supermarket,OSM,Bergen,Norge,NO
+R_b5ae135cdc8ab4fd,Carrefour Market,Carrefour Market,supermarket,OSM,Miribel,France,FR
+R_b7d8cf722fd89ac1,dm,dm,chemist,OSM,Bielefeld,Deutschland,DE
+R_b9ae4a74a2a4a4eb,Netto,Netto,supermarket,OSM,Seyssinet-Pariset,France,FR
+R_bc27211d38e47571,Carrefour,Carrefour,supermarket,OSM,Lyon,France,FR
+R_bdbcef67918d00e6,Alimentari Angelini,,convenience,OSM,Tartano,Italia,IT
+R_bdd3ce9128c9ee63,La Vie Claire Villeurbanne,La Vie Claire,convenience,OSM,Villeurbanne,France,FR
+R_be0b03e4d20b1167,Bio C' Bon,Bio C' Bon,supermarket,OSM,Montreuil,France,FR
+R_be16e80109757ff7,Rewe,REWE,supermarket,OSM,Kiel,Deutschland,DE
+R_bf17d8e8f76c80d0,Intermarché,Intermarché,supermarket,OSM,Soorts-Hossegor,France,FR
+R_bf354fc9569124b6,Aldi,Aldi,supermarket,OSM,London,United Kingdom,GB
+R_bf43148ca5bd9ef0,Carrefour City,Carrefour City,supermarket,OSM,Seyssinet-Pariset,France,FR
+R_bfd68bda06473b54,Spar,,supermarket,OSM,Chamonix-Mont-Blanc,France,FR
+R_c21534bb6a8a0e61,Auchan,Auchan,supermarket,OSM,Nancy,France,FR
+R_c2178ee934512235,Morrisons,Morrisons,supermarket,OSM,Sheffield,United Kingdom,GB
+R_c29ca37d01ac6f1a,Auchan Supermarché,Auchan,supermarket,OSM,Grenoble,France,FR
+R_c36eadfe4fb44b7b,Intermarché Super Bresson,Intermarché,supermarket,OSM,Bresson,France,FR
+R_c4334d9071ed8e55,Walmart,Walmart,department_store,OSM,New Westminster,Canada,CA
+R_c47da983cad6c40f,Auchan Supermarché,,supermarket,OSM,Bagneux,France,FR
+R_c49838ff7c285ef4,City Market,,supermarket,OSM,אור יהודה,ישראל,IL
+R_c4f9dd836fecf1b7,Lidl,Lidl,supermarket,OSM,Le Thillot,France,FR
+R_c57913292f79adc3,Intermarché,Intermarché,supermarket,OSM,Givet,France,FR
+R_c617f41d84243786,www.aldi.us,www.aldi.us,online,ONLINE,,,
+R_c75a0556c523c9cc,Intermarché Hyper,Intermarché Hyper,supermarket,OSM,Paris,France,FR
+R_c775bac997e9f41d,Sale,Sale,convenience,OSM,Rovaniemi,Suomi / Finland,FI
+R_c7b9d3216682759e,Carrefour Villeurbanne,Carrefour,supermarket,OSM,Villeurbanne,France,FR
+R_c96550eb60311230,L'Éléfàn,,supermarket,OSM,Grenoble,France,FR
+R_c96be91f6a6588cd,Auchan,Auchan,supermarket,OSM,Fontaine,France,FR
+R_c97258c94c1eaa58,WinCo Foods,WinCo Foods,supermarket,OSM,Edmonds,United States,US
+R_cb6e96aa723f224b,Carrefour City,Carrefour City,convenience,OSM,Grenoble,France,FR
+R_ccba2b322735ab07,Auchan,Auchan,supermarket,OSM,Clichy,France,FR
+R_cccb6407fd1aa446,Kiwi Damsgårdssundet,Kiwi,supermarket,OSM,Bergen,Norge,NO
+R_cdd362f644817dab,J.L. Produce,,greengrocer,OSM,Mountain View,United States,US
+R_ce27d66b170b2548,PLUS,PLUS,supermarket,OSM,Breskens,Nederland,NL
+R_ce98ff51a8a6f8de,Carrefour Lyon Part-Dieu,Carrefour,supermarket,OSM,Lyon,France,FR
+R_cf117190973f6f12,Satoriz Échirolles,,convenience,OSM,Échirolles,France,FR
+R_cf5d40263b9e5d30,Biocoop,Biocoop,supermarket,OSM,Saran,France,FR
+R_cf778649f3a4e380,Mango Supermarked,,convenience,OSM,Bergen,Norge,NO
+R_d0415c799f48670d,Marks & Spencer,Marks & Spencer,department_store,OSM,Cardiff,United Kingdom,GB
+R_d070b79bd12ed69b,Netto,Netto,supermarket,OSM,Prévessin,France,FR
+R_d1744692908e76f7,Boots,Boots,pharmacy,OSM,Airdrie,United Kingdom,GB
+R_d179221329161601,Angela Restaurant,,restaurant,OSM,Garoua II,Cameroun,CM
+R_d2187e1c23d5dc22,Kaufland,Kaufland,supermarket,OSM,Варна,България,BG
+R_d28f3932ce6b0262,Billa,Billa,supermarket,OSM,Mödling,Österreich,AT
+R_d39c56a7c754d165,U Express Lyon Université,Super U,supermarket,OSM,Lyon,France,FR
+R_d4911e961e6e7045,Rossmann,Rossmann,chemist,OSM,Hannover,Deutschland,DE
+R_d4f06c453385024f,Biocoop,Biocoop,supermarket,OSM,Vincennes,France,FR
+R_d51583706e1eec90,Carrefour Market,Carrefour Market,supermarket,OSM,Niort,France,FR
+R_d51b8cc75cb5ace8,Hofer,Hofer,supermarket,OSM,Wien,Österreich,AT
+R_d661d31ef463b4ec,Weis Markets,,supermarket,OSM,Perry Hall,United States,US
+R_d6d039e36ee6e2ef,E.Leclerc,E.Leclerc,supermarket,OSM,Poitiers,France,FR
+R_d768888c43e697a3,E.Leclerc,E.Leclerc,supermarket,OSM,Niort,France,FR
+R_d80e45a8b7ebfec9,Lidl,Lidl,supermarket,OSM,Marijampolė,Lietuva,LT
+R_d8a530f3557d2c1c,Netto Marken-Discount,Netto Marken-Discount,supermarket,OSM,Strausberg,Deutschland,DE
+R_d9b02fd2dd861887,Aldi,Aldi Nord,supermarket,OSM,Berlin,Deutschland,DE
+R_da6c7ee4ed567555,U Express,U Express,supermarket,OSM,Paris,France,FR
+R_daccd488a9b0ea0d,Paris Store,Paris Store,supermarket,OSM,Paris,France,FR
+R_db31710dcfa1f646,Franprix,Franprix,convenience,OSM,Paris,France,FR
+R_dc3e9f04d316ffe1,Colruyt,Colruyt,supermarket,OSM,Balen,België / Belgique / Belgien,BE
+R_dc6c1c5ee7a77436,まいづる本店ショッピングプラザ,,mall,OSM,唐津市,日本,JP
+R_dc7549100b9e4732,Intermarché Super,Intermarché Super,supermarket,OSM,Craponne,France,FR
+R_dd0c4efb24b4e2a0,E.Leclerc Drive,E.Leclerc Drive,outpost,OSM,Montélimar,France,FR
+R_dd450bb2d82ba9a2,Таврія В,,supermarket,OSM,Одеса,Україна,UA
+R_dd789a1bdbee04fc,Super U,Super U,supermarket,OSM,La Madeleine,France,FR
+R_ddf8158bc4f672f9,Netto,Netto,supermarket,OSM,Berlin,Deutschland,DE
+R_de734c939e076c73,Carrefour Express,Carrefour Express,convenience,OSM,Clichy,France,FR
+R_df3981a3e450a073,Spar Brønnøysund,Spar,supermarket,OSM,Brønnøysund,Norge,NO
+R_df569fafec2150c9,Lidl,Lidl,supermarket,OSM,London,United Kingdom,GB
+R_dfa9009645c24062,EDEKA,EDEKA,supermarket,OSM,Hannover,Deutschland,DE
+R_e0a91ed8cc55f424,Naturalia,Naturalia,convenience,OSM,Paris,France,FR
+R_e12032bdfadbc763,Whole Foods Market,Whole Foods Market,supermarket,OSM,Sunnyvale,United States,US
+R_e13a6b2fd20e5476,Auchan,Auchan,supermarket,OSM,Bron,France,FR
+R_e1e8c799bd13fbd0,Kiwi Bøhmergaten,Kiwi,supermarket,OSM,Bergen,Norge,NO
+R_e1f320b340d2ad52,Costco,Costco,wholesale,OSM,Sunnyvale,United States,US
+R_e39c0706849f3789,Sprouts Farmers Market,Sprouts Farmers Market,supermarket,OSM,Sunnyvale,United States of America,US
+R_e5056ffdc8e71d33,Apna Bazar,,supermarket,OSM,Sunnyvale,United States,US
+R_e511ba6a50e76080,Intermarché Contact,Intermarché,supermarket,OSM,Monestier-de-Clermont,France,FR
+R_e5bc809a3dcbf99e,Coop 14 super-marché coopératif,,convenience,OSM,Paris,France,FR
+R_e5fb953dfc40763f,Л'Этуаль,,cosmetics,OSM,Хабаровск,Россия,RU
+R_e644e24fb06dd979,Nespresso,Nespresso,coffee,OSM,Grad Zagreb,Hrvatska,HR
+R_e7c2f14ff37a2a56,Intermarché,Intermarché,supermarket,OSM,Domène,France,FR
+R_e812465582de5abd,Dino,Dino,supermarket,OSM,Grochowe,Polska,PL
+R_e869756709a8afbb,Conad,Conad,supermarket,OSM,Lido di Ostia,Italia,IT
+R_e8c0fbc4970b5102,Super U,Super U,supermarket,OSM,Marignier,France,FR
+R_e8f8504235314f93,Grocery Outlet,Grocery Outlet,supermarket,OSM,Milpitas,United States of America,US
+R_e9251d9eeb8e6930,EDEKA,EDEKA,supermarket,OSM,München,Deutschland,DE
+R_e95d93b14dfbeac9,Maxi ICA Stormarknad Landskrona,Maxi ICA Stormarknad,supermarket,OSM,Landskrona,Sverige,SE
+R_eb0b74ef987560a8,Penny,Penny,supermarket,OSM,Hannover,Deutschland,DE
+R_ec3af77d500ca7d7,Carrefour City Grenoble Viallet,Carrefour City,convenience,OSM,Grenoble,France,FR
+R_ed695c8c7476f580,Santa Lucia,,food_court,OSM,Communauté urbaine de Yaoundé,Cameroun,CM
+R_ed7b3a751b3058af,Les 400 Coop,,supermarket,OSM,Paris,France,FR
+R_ee3ec68d6c3c71dc,Lidl,Lidl,supermarket,OSM,Győr,Magyarország,HU
+R_ee6515a69683af4f,Intermarché Super,Intermarché Super,supermarket,OSM,Rennes,France,FR
+R_ee870f8e658ce039,Rossmann,Rossmann,chemist,OSM,Praha,Česko,CZ
+R_ef2d42c0235b45e9,Carrefour,Carrefour,convenience,OSM,Torino,Italia,IT
+R_f07f195e6ed23aa0,Auchan,Auchan,supermarket,OSM,Le Kremlin-Bicêtre,France,FR
+R_f0993f208c290330,Carrefour,Carrefour,supermarket,OSM,Baie-Mahault,France,FR
+R_f2415afb32511ecc,Maxima X,Maxima X,supermarket,OSM,Marijampolė,Lietuva,LT
+R_f260f61266acec0b,Auchan Supermarché,Auchan Supermarché,supermarket,OSM,Lyon,France,FR
+R_f2e64d863cf475a3,Mercadona,Mercadona,supermarket,OSM,Porto,Portugal,PT
+R_f30b899f0e490e39,Carrefour City,,supermarket,OSM,Briançon,France,FR
+R_f34ed966e377be6c,Franprix,Franprix,convenience,OSM,Montreuil,France,FR
+R_f377c22683c09faa,Brico E Leclerc,,doityourself,OSM,Port-Sainte-Foy-et-Ponchapt,France,FR
+R_f3fa6639f578b738,EDEKA Stroetmann,EDEKA,supermarket,OSM,Münster,Deutschland,DE
+R_f437b589c9015324,Carrefour Market,Carrefour Market,supermarket,OSM,Paris,France,FR
+R_f4440c06192ed60f,Casino,Casino,supermarket,OSM,Grenoble,France,FR
+R_f520cf8a928cb430,Monoprix,Monoprix,supermarket,OSM,Vincennes,France,FR
+R_f56bf2c0c7523465,Intermarché,Intermarché,supermarket,OSM,Brumath,France,FR
+R_f5877ff506b22769,L'Eau Vive,L'Eau Vive,supermarket,OSM,Saint-Égrève,France,FR
+R_f5da3bd7e5d76242,Lidl,Lidl,supermarket,OSM,Münster,Deutschland,DE
+R_f6ae31993af95d04,City Gross,City Gross,supermarket,OSM,Landskrona,Sverige,SE
+R_f7917f6d825b5023,Intermarché Express,Intermarché Express,convenience,OSM,Paris,France,FR
+R_f7a1b1999674be69,U Express,U Express,supermarket,OSM,Levallois-Perret,France,FR
+R_f7f8550097748eed,Auchan,Auchan,supermarket,OSM,Paris,France,FR
+R_f80bc09b76376add,Coop Prix Fenderen,Coop Prix,supermarket,OSM,Bergen,Norge,NO
+R_f849398a4e6e9322,Smart Foodservice Warehouse Stores,,variety_store,OSM,San Jose,United States,US
+R_f8534166d1700cd3,Bep 250,,convenience,OSM,Bergen,Norge,NO
+R_f913ddc627c36b6b,Intermarché Contact,Intermarché Contact,convenience,OSM,Val-d'Arc,France,FR
+R_f95d3df99cc6fbc5,Centre Commercial E.Leclerc,Centre Commercial E.Leclerc,supermarket,OSM,Carrières-sous-Poissy,France,FR
+R_fae89c0a6416a556,Carrefour City,Carrefour City,supermarket,OSM,Le Pont-de-Claix,France,FR
+R_fb17a6bf1919d5f0,X:-tra,X:-tra,supermarket,OSM,Landskrona,Sverige,SE
+R_fb377f18f534a039,Netto Marken-Discount,Netto Marken-Discount,supermarket,OSM,Berlin,Deutschland,DE
+R_fca5567441999fd0,Auchan,Auchan,supermarket,OSM,Taverny,France,FR
+R_fd8ddd6a5af0bc13,Aldi,Aldi,supermarket,OSM,Minneapolis,United States,US
+R_fdb91fb052f98e34,Carrefour,Carrefour,supermarket,OSM,Ivry-sur-Seine,France,FR
+R_fdd492480e086490,Carrefour City,Carrefour City,convenience,OSM,Saint-Ouen-sur-Seine,France,FR
+R_fec3cc73015725ab,Tesco Express,Tesco Express,convenience,OSM,Y Graig,United Kingdom,GB
+R_ff2f830492745fce,REWE,REWE,supermarket,OSM,Berlin,Deutschland,DE
+R_ff307b9c81ce2017,Aldi Süd,ALDI Süd,supermarket,OSM,Mainz,Deutschland,DE
+R_ff485c6e3f6d438f,Rimi,Rimi,supermarket,OSM,Tallinn,Eesti,EE
+R_ffbf497853dea0f0,Monop'daily,,supermarket,OSM,Colombier-Saugnieu,France,FR
