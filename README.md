@@ -10,7 +10,7 @@ How do French grocery chains position on price and promotion? This project clean
 
 | Finding | Evidence |
 |---|---|
-| **E.Leclerc is the cheapest large French chain: 9% below the market median.** | Index built on 5,159 products across 11 chains; 87% of E.Leclerc's comparable products are priced below the cross-chain median. |
+| **E.Leclerc has the lowest prices of the 11 chains: 9% below the market median.** | Index built on 5,159 products across 11 chains; 87% of E.Leclerc's comparable products are priced below the cross-chain median. |
 | **Spar is the most expensive chain (25% above median).** | Based on 348 comparable products. Franprix (+19%, 1,380 products), Monoprix (+10%) and Casino (+9%) follow. |
 | **Auchan, Carrefour and Intermarché sit at the market median.** | Index of about 100. Use the mean index and the share of products below median to tell them apart, because medians tie at 100. |
 | **Low price does not mean more promotions.** | E.Leclerc's share of discounted prices (2.5%) is mid-pack among 9 chains. Franprix has the highest (6.9%). |
