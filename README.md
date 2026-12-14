@@ -10,9 +10,9 @@ How do French grocery chains position on price and promotion? This project clean
 
 | Finding | Evidence |
 |---|---|
-| **E.Leclerc has the lowest prices of the 11 chains: 9% below the market median.** | Index built on 5,159 products across 11 chains; 87% of E.Leclerc's comparable products are priced below the cross-chain median. |
-| **Spar is the most expensive chain (25% above median).** | Based on 348 comparable products. Franprix (+19%, 1,380 products), Monoprix (+10%) and Casino (+9%) follow. |
-| **Auchan, Carrefour and Intermarché sit at the market median.** | Index of about 100. Use the mean index and the share of products below median to tell them apart, because medians tie at 100. |
+| **E.Leclerc has the lowest prices of the 11 chains: 9% below the cross-chain median.** | Index built on 5,159 products across 11 chains; 87% of E.Leclerc's comparable products are priced below the cross-chain median. | 
+| **Spar is the most expensive of the 11 chains compared (25% above median).** | Based on 348 comparable products. Franprix (+19%, 1,380 products), Monoprix (+10%) and Casino (+9%) follow. |
+| **Auchan, Carrefour and Intermarché sit at the cross-chain median.** | Index of about 100. Use the mean index and the share of products below median to tell them apart, because medians tie at 100. |
 | **Low price does not mean more promotions.** | E.Leclerc's share of discounted prices (2.5%) is mid-pack among 9 chains. Franprix has the highest (6.9%). |
 | **Discounts are rare in French prices: 2.4% of observations, average depth 22%.** | The US shows 37.0%, but 66% of US discounts are loyalty-program prices and Safeway alone is about half of US observations, so this reflects how contributors record prices. |
 | **Discount depth differs by chain.** | Among French chains with 100+ valid depths: E.Leclerc 28.6%, Monoprix 25.5%, Carrefour 23.7%, Auchan 13.7%, Biocoop 6.1%. |
@@ -48,6 +48,7 @@ Design notes and the ER diagram are in [`docs/DESIGN.md`](docs/DESIGN.md); the P
 - Median ties at 100 are a method artifact; the dashboard uses the average index where chains need to be separated.
 - "Share of prices discounted" counts observations flagged as discounted. It is not promotion intensity, and cross-country gaps are partly recording behaviour.
 - Currencies are never mixed or converted; all price comparisons are within one currency.
+- Observations are crowd-sourced, not a random sample, and are not weighted by store count or sales, so results describe this dataset rather than the whole French market.
 
 ## Reproduce
 
