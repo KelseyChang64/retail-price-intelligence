@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the whole analysis pipeline in order: sql/analysis/01 ... 05.
+"""Run the whole analysis pipeline in order: sql/analysis/01 ... 06.
 
 Usage:
     python python/run_all.py --db retail.db

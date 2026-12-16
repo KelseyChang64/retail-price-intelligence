@@ -1,0 +1,34 @@
+﻿sold_by_at_least_n_chains,chain,products,median_index,pct_vs_median
+8,E.Leclerc,107,84.1,-15.9
+8,Intermarché,108,90.4,-9.6
+8,Auchan,105,95.1,-4.9
+8,Système U,102,97.3,-2.7
+8,Match,30,99.8,-0.2
+8,G20,57,102.0,2.0
+8,Carrefour,109,102.3,2.3
+8,Monoprix,96,108.8,8.8
+8,Casino Group,46,123.0,23.0
+8,Franprix,95,123.4,23.4
+8,Spar,63,132.0,32.0
+7,E.Leclerc,268,85.2,-14.8
+7,Intermarché,260,92.1,-7.9
+7,Auchan,264,95.5,-4.5
+7,Système U,254,98.6,-1.4
+7,Match,54,100.0,0.0
+7,Carrefour,269,101.6,1.6
+7,G20,120,104.5,4.5
+7,Monoprix,211,110.6,10.6
+7,Franprix,213,122.8,22.8
+7,Casino Group,82,126.3,26.3
+7,Spar,99,131.9,31.9
+5,E.Leclerc,1304,87.6,-12.4
+5,Intermarché,1107,96.6,-3.4
+5,Auchan,1167,99.2,-0.8
+5,Carrefour,1299,100.0,0.0
+5,Match,163,100.0,0.0
+5,Système U,1054,100.0,0.0
+5,G20,276,103.9,3.9
+5,Monoprix,679,111.0,11.0
+5,Casino Group,203,115.1,15.1
+5,Franprix,718,122.7,22.7
+5,Spar,230,130.9,30.9

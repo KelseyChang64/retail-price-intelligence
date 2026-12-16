@@ -10,7 +10,7 @@ SELECT
     COUNT(*)                      AS product_chain_prices
 FROM product_chain_price_index;
 
--- R2. Chain ranking: cheapest to most expensive (index 100 = market median)
+-- R2. Chain ranking: cheapest to most expensive (index 100 = median of the chains compared)
 SELECT chain, comparable_products, median_index, pct_vs_market, mean_index, pct_products_below_median
 FROM view_chain_price_positioning
 ORDER BY median_index;

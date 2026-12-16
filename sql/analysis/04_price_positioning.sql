@@ -3,17 +3,17 @@
 --
 -- Business question:
 --   For the same product, which retail chains are priced above or
---   below the market, and by how much?
+--   below the other chains in the comparison, and by how much?
 --
 -- Method:
 --   1. Scope: cleaned observations, France, EUR only (no currency mixing), observations from
 --      2025-01-01 onward (avoids comparing prices years apart), chains
 --      recognized in Analysis 01, regular (non-discounted) prices only.
 --   2. One price per product per chain = average of its observations.
---   3. Keep products sold by at least 3 chains, so a market reference exists.
+--   3. Keep products sold by at least 3 chains, so a reference price exists.
 --   4. Reference price = median of the chain-level prices for that product.
 --   5. Price index = chain price / reference price * 100
---      (100 = market median, 110 = 10% above, 90 = 10% below).
+--      (100 = median of the chains compared, 110 = 10% above, 90 = 10% below).
 --   6. Chain index = median of its product indices (robust to outliers).
 --      Chains with fewer than 200 comparable products are not ranked.
 --
@@ -45,7 +45,7 @@ GROUP BY o.product_code, rc.chain;
 
 CREATE INDEX idx_pcp_product ON product_chain_prices (product_code);
 
--- Step 3-5: market reference (median across chains) and index per product-chain
+-- Step 3-5: reference price (median across the chains)  and index per product-chain
 CREATE TABLE product_chain_price_index AS
 WITH ranked AS (
     SELECT

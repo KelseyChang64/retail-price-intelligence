@@ -150,3 +150,26 @@ This project uses the Retail Product Catalog & Observed Prices (2026-09-01) data
 The dataset is based on data from Open Prices and Open Food Facts, with location data from OpenStreetMap.
 
 The dataset is distributed under the Open Database License (ODbL 1.0).
+
+
+## Analysis layer (added after the CS50 submission)
+
+The four core tables above are never modified. The SQL files in `sql/analysis/` run in numbered order and add derived tables and views on top of them. Files ending in `b` only report results.
+
+| Step | Object created | Purpose |
+|---|---|---|
+| 01 | `retailer_chains` | Maps each retailer to a chain and banner, so that spelling variants of one chain are grouped |
+| 02 | `observation_flags`, `view_price_observations_dedup` | Flags candidate duplicate observations; nothing is deleted |
+| 03 | `price_outlier_flags`, `view_price_observations_clean` | Flags prices far from the same product's median; the clean view excludes duplicates and outliers |
+| 04 | `product_chain_prices`, `product_chain_price_index`, `view_chain_price_positioning` | Price positioning index by chain (France, EUR) |
+| 05 | `discount_observations` and discount views | Discount frequency and depth by country and chain |
+| 06b | (results only) | Sensitivity check: repeats the chain ranking on products sold by many chains, a rough proxy for everyday items |
+
+Design choices:
+- **Flag, do not delete.** Duplicates and outliers are marked in separate tables, and the cleaned data is exposed as a view. The original rows stay available, and the effect of cleaning is measured in `02b` and `03b`.
+- **Cleaning comes before analysis.** Steps 04 and 05 read `view_price_observations_clean`.
+- **No currency mixing.** Every price comparison stays inside one currency; the positioning analysis is limited to France / EUR.
+- **Observed prices, not sales.** The data supports price and discount analysis only, not sales volume, revenue, inventory or margin.
+- **Comparisons are within the data.** "Median" in the positioning index means the median of the chains compared, not the whole French market. See `LIMITATIONS.md`.
+
+Run the whole pipeline with `python python/run_all.py --db retail.db`.
