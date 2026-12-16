@@ -85,6 +85,7 @@ The main points are below; the full list is in [LIMITATIONS.md](LIMITATIONS.md).
 - Median ties at 100 are a method artifact; the dashboard uses the average index where chains need to be separated.
 - "Share of prices discounted" counts observations flagged as discounted. It is not promotion intensity, and cross-country gaps are partly recording behaviour.
 - Currencies are never mixed or converted; all price comparisons are within one currency.
+- Observations are crowd-sourced, not a random sample, and are not weighted by store count or sales, so results describe this dataset rather than the whole French market.
 
 ## Reproduce
 
@@ -111,4 +112,4 @@ Price data comes from [Open Prices](https://prices.openfoodfacts.org/), part of 
 
 ## Author
 
-Qi Chang, M.Eng. System Design Engineering, University of Waterloo.
+Qi Chang, M.Eng. System Design Engineering, University of Waterloo. [www.linkedin.com/in/qi-chang-kelsey]
